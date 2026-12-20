@@ -31,6 +31,10 @@
 - **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
 - **커넥션 누수**: 비정상 종료 시 소켓이 닫히지 않는 원인을 추적해 해결
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Skills
 
 - Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
@@ -39,10 +43,18 @@
 - Infra: AWS EC2, GitHub Actions
 - AI Tool: Claude Code, Codex
 
+</td>
+<td width="50%" valign="top">
+
 ### Certifications
 
 - 정보처리기사, 2026.12
 - SQL 개발자(SQLD), 2025.04
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### How I Work
 
@@ -50,6 +62,13 @@
 - 열정 대신 **체력**으로
 - 회상 대신 **회고**로
 
+</td>
+<td width="50%" valign="top">
+
 ### Contact
 
 - Email: tjtfy7028@gmail.com
+
+</td>
+</tr>
+</table>
