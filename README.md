@@ -8,7 +8,7 @@
 동료와 사용자가 겪는 불편을 찾아 고치는 일을 좋아합니다.<br/>
 요즘은 AI Agent가 팀의 방식대로 일하게 만드는 Harness를 만들고 있습니다.
 
-### 이력
+### Experience
 
 **[해치랩](https://hatchlab.io)**, AI Native 풀스택 개발자, 2026.08 ~ 2026.12<br/>
 팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
@@ -31,24 +31,24 @@
 - **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
 - **커넥션 누수**: 비정상 종료 시 소켓이 닫히지 않는 원인을 추적해 해결
 
-### 기술
+### Skills
 
 - Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
 - Data: MySQL, Redis, Redis Stream
 - Infra: AWS EC2, GitHub Actions
 - AI Tool: Claude Code, Codex
 
-### 자격증
+### Certifications
 
 - 정보처리기사, 2026.12
 - SQL 개발자(SQLD), 2025.04
 
-### 일하는 방식
+### How I Work
 
 - 목표 대신 **시스템**으로
 - 열정 대신 **체력**으로
 - 회상 대신 **회고**로
 
-### 연락
+### Contact
 
 - Email: tjtfy7028@gmail.com
