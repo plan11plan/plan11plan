@@ -10,14 +10,14 @@
 
 ### Experience
 
-**[해치랩](https://hatchlab.io)**, AI Native Engineer, 2026.08 ~ 2026.12<br/>
+**[해치랩](https://hatchlab.io) (5개월)**, AI Native Engineer, 2026.08 ~ 2026.12<br/>
 팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
 
 - **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness를 구축해 개발자는 테스트 계획만 검토
 - **사내 공용 Skill**: 팀원들이 같은 수정 요청을 반복하는 문제를 사용 이력에서 발견해 Claude Code Skill로 만들고, 사용 빈도와 성공률을 측정해 유지보수
 - **AI 활용 환경**: 작업마다 필요한 Agent를 조합하는 Multi-Agent Orchestration 환경을 도입하고 운영
 
-**[여운](https://github.com/team-yeowun/yeowun-backend)**, 백엔드, 2026.06 ~ 2026.12<br/>
+**[여운](https://github.com/team-yeowun/yeowun-backend) (6개월)**, 백엔드, 2026.06 ~ 2026.12<br/>
 전시를 찾고 관람 후 감상을 AI의 도움으로 기록하는 웹앱
 
 - **수집 파이프라인**: 일부 API만 실패해도 전체가 롤백되던 수집을 Redis Stream 단계별 처리로 재설계해 실패한 단계부터 재시도
@@ -25,7 +25,7 @@
 - **장애 대응**: 외부 LLM 장애는 Circuit Breaker와 다른 LLM 전환으로, Redis 장애는 Sentinel 자동 failover로 대응
 - **자동화**: API 스펙이 바뀌면 AI가 프론트엔드 수정 PR을 만들도록 구현해, 8주간 변경 100건을 동료의 PR 검토만으로 반영
 
-**[런키](https://github.com/dnd-side-project/dnd-13th-6-backend)**, 팀장, 백엔드, 2025.07 ~ 2025.08<br/>
+**[런키](https://github.com/dnd-side-project/dnd-13th-6-backend) (2개월)**, 팀장, 백엔드, 2025.07 ~ 2025.08<br/>
 지도에서 크루원의 위치를 실시간으로 보며 달리는 러닝 앱
 
 - **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
