@@ -50,5 +50,4 @@
 
 ### 연락
 
-- Blog: [plan22plan.tistory.com](https://plan22plan.tistory.com)
 - Email: tjtfy7028@gmail.com
