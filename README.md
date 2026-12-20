@@ -4,6 +4,51 @@
 <br/>
 
 ## 김진수 | Backend Developer
-- 목표 대신  **시스템**으로
-- 열정 대신  **체력**으로
-- 회상 대신  **회고**로
+
+동료와 사용자가 겪는 불편을 찾아 고치는 일을 좋아합니다.<br/>
+요즘은 AI Agent가 팀의 방식대로 일하게 만드는 Harness를 만들고 있습니다.
+
+### 이력
+
+**[해치랩](https://hatchlab.io)**, AI Native 풀스택 개발자, 2026.08 ~ 2026.12<br/>
+팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
+
+- **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness를 구축해 개발자는 테스트 계획만 검토
+- **사내 공용 Skill**: 팀원들이 같은 수정 요청을 반복하는 문제를 사용 이력에서 발견해 Claude Code Skill로 만들고, 사용 빈도와 성공률을 측정해 유지보수
+- **AI 활용 환경**: 작업마다 필요한 Agent를 조합하는 Multi-Agent Orchestration 환경을 도입하고 운영
+
+**[여운](https://github.com/team-yeowun/yeowun-backend)**, 백엔드, 2026.06 ~ 2026.12<br/>
+전시를 찾고 관람 후 감상을 AI의 도움으로 기록하는 웹앱
+
+- **수집 파이프라인**: 일부 API만 실패해도 전체가 롤백되던 수집을 Redis Stream 단계별 처리로 재설계해 실패한 단계부터 재시도
+- **조회 성능**: 인기순 조회의 반복 집계 병목은 반정규화로, 부하 시 실패하던 목록 조회는 Redis Cache로 해결
+- **장애 대응**: 외부 LLM 장애는 Circuit Breaker와 다른 LLM 전환으로, Redis 장애는 Sentinel 자동 failover로 대응
+- **자동화**: API 스펙이 바뀌면 AI가 프론트엔드 수정 PR을 만들도록 구현해, 8주간 변경 100건을 동료의 PR 검토만으로 반영
+
+**[런키](https://github.com/dnd-side-project/dnd-13th-6-backend)**, 팀장, 백엔드, 2025.07 ~ 2025.08<br/>
+지도에서 크루원의 위치를 실시간으로 보며 달리는 러닝 앱
+
+- **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
+- **커넥션 누수**: 비정상 종료 시 소켓이 닫히지 않는 원인을 추적해 해결
+
+### 플레이북
+
+- [**ryo-engineering-harness**](https://github.com/plan11plan/ryo-engineering-harness): AI가 저처럼 생각하고 일하도록 돕는 문서 모음. PR 작성 스킬, 한국어 교정 명령어, 멀티 에이전트 팀 구성 명령어가 있습니다.
+
+### 기술
+
+- Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
+- Data: MySQL, Redis, Redis Stream
+- Infra: AWS EC2, GitHub Actions
+- AI Tool: Claude Code, Codex
+
+### 일하는 방식
+
+- 목표 대신 **시스템**으로
+- 열정 대신 **체력**으로
+- 회상 대신 **회고**로
+
+### 연락
+
+- Blog: [plan22plan.tistory.com](https://plan22plan.tistory.com)
+- Email: tjtfy7028@gmail.com
