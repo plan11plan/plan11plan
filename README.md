@@ -10,7 +10,7 @@
 
 ### Experience
 
-**[해치랩](https://hatchlab.io)**, AI Native 풀스택 개발자, 2026.08 ~ 2026.12<br/>
+**[해치랩](https://hatchlab.io)**, AI Native Engineer, 2026.08 ~ 2026.12<br/>
 팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
 
 - **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness를 구축해 개발자는 테스트 계획만 검토
