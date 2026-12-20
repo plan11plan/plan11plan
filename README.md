@@ -13,7 +13,7 @@
 **[해치랩](https://hatchlab.io) (5개월)**, AI Native Engineer, 2026.08 ~ 2026.12<br/>
 팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
 
-- **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness를 구축해 개발자는 테스트 계획만 검토
+- **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness와, 실패한 테스트를 고쳐 다시 실행하는 Self-Improving Loop를 구축해 개발자는 테스트 계획만 검토
 - **사내 공용 Skill**: 팀원들이 같은 수정 요청을 반복하는 문제를 사용 이력에서 발견해 Claude Code Skill로 만들고, 사용 빈도와 성공률을 측정해 유지보수
 - **AI 활용 환경**: 작업마다 필요한 Agent를 조합하는 Multi-Agent Orchestration 환경을 도입하고 운영
 
