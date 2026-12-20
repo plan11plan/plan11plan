@@ -38,6 +38,11 @@
 - Infra: AWS EC2, GitHub Actions
 - AI Tool: Claude Code, Codex
 
+### 자격증
+
+- 정보처리기사, 2026.12
+- SQL 개발자(SQLD), 2025.04
+
 ### 일하는 방식
 
 - 목표 대신 **시스템**으로
