@@ -20,7 +20,7 @@
 **[여운](https://github.com/team-yeowun/yeowun-backend) (6개월)**, Backend, 2026.06 ~ 2026.12<br/>
 전시를 찾고 관람 후 감상을 AI의 도움으로 기록하는 웹앱
 
-- **수집 파이프라인**: 일부 API만 실패해도 전체가 롤백되던 수집을 Redis Stream 단계별 처리로 재설계해 실패한 단계부터 재시도
+- **수집 파이프라인**: 일부 API만 실패해도 전체가 롤백되던 수집을 Redis Stream 단계별 처리로 재설계해, 실패한 단계부터 재시도하고 최종 실패 건은 DLQ로 격리
 - **조회 성능**: 인기순 조회의 반복 집계 병목은 반정규화로, 부하 시 실패하던 목록 조회는 Redis Cache로 해결
 - **장애 대응**: 외부 LLM 장애는 Circuit Breaker와 다른 LLM 전환으로, Redis 장애는 Sentinel 자동 failover로 대응
 - **자동화**: API 스펙이 바뀌면 AI가 프론트엔드 수정 PR을 만들도록 구현해, 8주간 변경 100건을 동료의 PR 검토만으로 반영
