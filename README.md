@@ -34,7 +34,8 @@
 ### Skills
 
 - Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
-- Data: MySQL, Redis, Redis Stream
+- Messaging: Redis Stream
+- Data: MySQL, Redis
 - Infra: AWS EC2, GitHub Actions
 - AI Tool: Claude Code, Codex
 
