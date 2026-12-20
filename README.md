@@ -31,10 +31,6 @@
 - **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
 - **커넥션 누수**: 비정상 종료 시 소켓이 닫히지 않는 원인을 추적해 해결
 
-### 플레이북
-
-- [**ryo-engineering-harness**](https://github.com/plan11plan/ryo-engineering-harness): AI가 저처럼 생각하고 일하도록 돕는 문서 모음. PR 작성 스킬, 한국어 교정 명령어, 멀티 에이전트 팀 구성 명령어가 있습니다.
-
 ### 기술
 
 - Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
