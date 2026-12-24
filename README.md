@@ -41,10 +41,10 @@
 </td>
 <td width="740">
 
-- Redis Stream으로 전시 수집을 단계별로 분리해, 실패한 단계부터 재시도
+- Outbox, Redis Stream, DLQ로 누락을 막는 전시 자동 수집 파이프라인 설계
 - 조회 반정규화로 p99 760ms → 28ms, Redis Cache로 p95 28.2초 → 10ms
 - Throttling으로 LLM 초과 과금 방지, Circuit Breaker로 장애 시 다른 LLM으로 전환
-- API 스펙이 바뀌면 AI가 프론트엔드 수정 PR 생성, 8주간 100건 반영
+- AI로 API 변경에 따른 프론트엔드 수정 PR 자동화, 8주간 100건 반영
 - 사용자 인터뷰로 부족한 관람 정보를 보강해, 회고 작성자 30명 중 2명 → 9명으로 증가
 
 </td>
