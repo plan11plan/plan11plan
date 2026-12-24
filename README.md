@@ -3,74 +3,96 @@
 </div>
 <br/>
 
-## 김진수 | Backend Developer
-
-동료와 사용자가 겪는 불편을 찾아 고치는 일을 좋아합니다.
-
-요즘은 "이걸 이렇게 일해볼 수 있지 않을까?"라는 호기심으로 AI를 활용한 업무 효율화에 몰입하고 있으며,<br/>
-AI의 정확도를 높이는 깨끗한 데이터 생성 방법을 고민하고 있습니다.
-
-### Experience
-
-**[해치랩](https://hatchlab.io) (5개월)**, AI Native Engineer, 2026.08 ~ 2026.12<br/>
-팀원들이 AI로 더 편하게 일하도록 사내 개발 환경과 업무 도구 개발
-
-- **E2E 테스트 자동화**: Planner, Generator, Healer Agent가 테스트를 계획, 작성, 수정하는 Harness와, 실패한 테스트를 고쳐 다시 실행하는 자가 개선 루프를 구축해 개발자는 테스트 계획만 검토
-- **사내 공용 Skill**: 팀원들이 같은 수정 요청을 반복하는 문제를 사용 이력에서 발견해 Claude Code Skill로 만들고, 사용 빈도와 성공률을 측정해 유지보수
-- **AI 활용 환경**: 작업마다 필요한 Agent를 조합하는 Multi-Agent Orchestration 환경을 도입하고 운영
-
-**[여운](https://github.com/team-yeowun/yeowun-backend) (6개월)**, Backend, 2026.06 ~ 2026.12<br/>
-전시를 찾고 관람 후 감상을 AI의 도움으로 기록하는 웹앱
-
-- **수집 파이프라인**: 일부 API만 실패해도 전체가 롤백되던 수집을 Redis Stream 단계별 처리로 재설계해, 실패한 단계부터 재시도하고 최종 실패 건은 DLQ로 격리
-- **조회 성능**: 인기순 조회의 반복 집계 병목은 반정규화로, 부하 시 실패하던 목록 조회는 Redis Cache로 해결
-- **장애 대응**: 외부 LLM 장애는 Circuit Breaker와 다른 LLM 전환으로, Redis 장애는 Sentinel 자동 failover로 대응
-- **자동화**: API 스펙이 바뀌면 AI가 프론트엔드 수정 PR을 만들도록 구현해, 8주간 변경 100건을 동료의 PR 검토만으로 반영
-
-**[런키](https://github.com/dnd-side-project/dnd-13th-6-backend) (2개월)**, Team Lead, Backend, 2025.07 ~ 2025.08<br/>
-지도에서 크루원의 위치를 실시간으로 보며 달리는 러닝 앱
-
-- **실시간 위치 공유**: Polling 방식을 WebSocket(STOMP) 서버 푸시로 전환
-- **커넥션 누수**: 비정상 종료 시 소켓이 닫히지 않는 원인을 추적해 해결
+<h2 align="center">Work Experience</h2>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="260">
 
-### Skills
+### 해치랩
 
-- Back-end: Java, Spring Boot, Spring WebSocket(STOMP)
-- Messaging: Redis Stream
-- Data: MySQL, Redis
-- Infra: AWS EC2, GitHub Actions
-- AI Tool: Claude Code, Codex
+**AI Native Engineer(QA)**<br/>
+2026.08 ~ 2026.12
 
 </td>
-<td width="50%" valign="top">
+<td width="740">
 
-### Certifications
-
-- 정보처리기사, 2026.12
-- SQL 개발자(SQLD), 2025.04
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### How I Work
-
-- 목표 대신 **시스템**으로
-- 열정 대신 **체력**으로
-- 회상 대신 **회고**로
-
-</td>
-<td width="50%" valign="top">
-
-### Contact
-
-- Email: tjtfy7028@gmail.com
+- 결제 승인 타임아웃으로 생길 수 있는 중복 결제를 발견해 방지
+- AI Agent로 E2E 테스트 작성부터 실패 수정까지 자동화
+- AI가 작성한 코드를 다른 모델이 교차 검토하는 절차 구축, 검토 비용 63% 절감
+- Multi-Agent 워크플로우 사내 공유와 Skill 개발
 
 </td>
 </tr>
 </table>
+
+<h2 align="center">Side Project</h2>
+
+<table>
+<tr>
+<td width="260">
+
+### 여운
+
+전시 관람 회고 웹앱<br/>
+**Backend**<br/>
+2026.06 ~ 2026.12
+
+</td>
+<td width="740">
+
+- Redis Stream으로 전시 수집을 단계별로 분리해, 실패한 단계부터 재시도
+- 조회 반정규화로 p99 760ms → 28ms, Redis Cache로 p95 28.2초 → 10ms
+- Throttling으로 LLM 초과 과금 방지, Circuit Breaker로 장애 시 다른 LLM으로 전환
+- API 스펙이 바뀌면 AI가 프론트엔드 수정 PR 생성, 8주간 100건 반영
+- 사용자 인터뷰로 부족한 관람 정보를 보강해, 회고 작성자 30명 중 2명 → 9명으로 증가
+
+</td>
+</tr>
+<tr>
+<td width="260">
+
+### 런키
+
+실시간 위치 공유 러닝 앱<br/>
+**Team Lead, Backend**<br/>
+2025.07 ~ 2025.08
+
+</td>
+<td width="740">
+
+- 위치 공유를 Polling에서 WebSocket(STOMP) 서버 푸시로 전환
+- 비정상 종료 시 소켓이 닫히지 않던 커넥션 누수 해결
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">Skills</h2>
+
+<table>
+<tr>
+<td width="260"><b>Backend</b></td>
+<td width="740">Java, Spring Boot, Spring WebSocket(STOMP)</td>
+</tr>
+<tr>
+<td width="260"><b>Data</b></td>
+<td width="740">MySQL, Redis</td>
+</tr>
+<tr>
+<td width="260"><b>Test &amp; Monitoring</b></td>
+<td width="740">k6, Grafana, Playwright</td>
+</tr>
+<tr>
+<td width="260"><b>Infra</b></td>
+<td width="740">AWS EC2, GitHub Actions</td>
+</tr>
+<tr>
+<td width="260"><b>AI Tool</b></td>
+<td width="740">Claude Code, Codex</td>
+</tr>
+</table>
+
+<br/>
+
+<p align="center">tjtfy7028@gmail.com</p>
